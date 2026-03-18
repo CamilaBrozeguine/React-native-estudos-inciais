@@ -2,7 +2,8 @@ import React from "react";
 import { View, Text} from "react-native";
 import { useForm, Controller } from "react-hook-form";
 import { Input } from "@/components/input";
-import { Button } from "@/components/Button"
+import { Button } from "@/components/Button";
+import { LinearGradient } from 'expo-linear-gradient';
 
 
 export default function App() {
@@ -92,8 +93,14 @@ export default function App() {
         )}
       />
 
-      <Button title="Enviar" onPress={handleSubmit(onSubmit)} />
-
+      <LinearGradient
+        colors={["#00c6ff", "#df4956"]}
+        style={{ borderRadius: 8, overflow: "hidden" , marginTop: 16  }}
+        start={{ x: 1, y: 0 }}
+        end={{ x: 1, y: 0 }}
+      >
+        <Button title="Enviar" onPress={handleSubmit(onSubmit)} />
+      </LinearGradient>
     </View>
   );
 }

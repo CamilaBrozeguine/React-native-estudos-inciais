@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "lucide-react": "^0.577.0",
+    "react-native-linear-gradient": "^2.8.3"
+  }
+}
